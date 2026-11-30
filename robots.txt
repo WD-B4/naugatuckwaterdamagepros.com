@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://naugatuckwaterdamagepros.com/sitemap.xml
